@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "blog-cover-1",
+      "description": "Abstract colorful geometric shapes",
+      "imageUrl": "https://images.unsplash.com/photo-1709626011485-6fe000ea2dbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGdlb21ldHJpY3xlbnwwfHx8fDE3Njg3NDY2NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract geometric"
+    },
+    {
+      "id": "blog-cover-2",
+      "description": "Laptop on a desk with code on the screen",
+      "imageUrl": "https://images.unsplash.com/photo-1672385277648-85eddc237a2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2RpbmclMjBsYXB0b3B8ZW58MHx8fHwxNzY4NzQ2NjQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coding laptop"
+    },
+    {
+      "id": "blog-cover-3",
+      "description": "Futuristic city skyline at night",
+      "imageUrl": "https://images.unsplash.com/photo-1535021131637-96f0c931f5d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmdXR1cmlzdGljJTIwY2l0eXxlbnwwfHx8fDE3Njg2NDc2MzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "blog-cover-4",
+      "description": "A quiet library with shelves of books",
+      "imageUrl": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsaWJyYXJ5JTIwYm9va3N8ZW58MHx8fHwxNzY4NjY3NTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library books"
+    },
+    {
+      "id": "blog-cover-5",
+      "description": "Close-up of a complex circuit board",
+      "imageUrl": "https://images.unsplash.com/photo-1651340527836-263c5072968e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZWNobm9sb2d5JTIwY2lyY3VpdHxlbnwwfHx8fDE3Njg3MjkyODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "technology circuit"
+    },
+    {
+      "id": "blog-cover-6",
+      "description": "Streamlining internal operations",
+      "imageUrl": "https://images.unsplash.com/photo-1764795849885-e226e3cabe87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvcGVyYXRpb25zJTIwZWZmaWNpZW5jeXxlbnwwfHx8fDE3Njg3NTIxOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "operations efficiency"
+    },
+    {
+      "id": "blog-cover-7",
+      "description": "Custom vendor management platform",
+      "imageUrl": "https://images.unsplash.com/photo-1726066012801-14d892021339?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx2ZW5kb3IlMjBtYW5hZ2VtZW50fGVufDB8fHx8MTc2ODc1MjE5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vendor management"
+    },
+    {
+      "id": "blog-cover-8",
+      "description": "Building a partnership ecosystem",
+      "imageUrl": "https://images.unsplash.com/photo-1585984968562-1443b72fb0dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwYXJ0bmVyc2hpcCUyMGVjb3N5c3RlbXxlbnwwfHx8fDE3Njg3NTIxOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "partnership ecosystem"
+    },
+    {
+      "id": "cta-image-1",
+      "description": "Business meeting for vendor management strategy",
+      "imageUrl": "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?w=800&auto=format&fit=crop",
+      "imageHint": "business meeting"
+    }
+  ]
+}

@@ -15,7 +15,7 @@ Welcome to the CA Monk Blog Application assignment! This project tests your abil
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd camonk-interview
+   cd CA MONK-interview
    ```
 
 2. **Install dependencies**
@@ -152,7 +152,7 @@ Using JSON Server is mandatory. Please use the provided JSON Server setup rather
 Use **Tailwind CSS** and **shadcn/ui** for styling. You are expected to install, configure, and use both Tailwind CSS and shadcn/ui components in your implementation.
 
 **Have more questions?**  
-If you have any additional doubts, feel free to reach out at: `developer@camonk.com`.
+If you have any additional doubts, feel free to reach out at: `developer@CA MONK.com`.
 
 
 Good luck! 🚀
